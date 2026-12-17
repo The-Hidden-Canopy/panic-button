@@ -1,5 +1,23 @@
 # PANIC BUTTON
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+Panic Button is a local Windows party app that turns everyday mishaps into absurd mock emergencies. The maps, alerts, and incident reports are simulated, even when the pizza really is late.
+
+### 简体中文
+
+Panic Button 是一款在 Windows 本地运行的派对应用，把日常小麻烦演成一本正经的荒诞警情。地图、警报和事件报告都是模拟的，就算披萨真的迟到了。
+
+### 日本語
+
+Panic Button は、日常の小さなトラブルを大げさな模擬緊急事態に変える、Windows 向けのローカルパーティーアプリです。ピザが本当に遅れていても、地図や警報、状況報告はすべてフィクションです。
+
+### Français
+
+Panic Button est une application de fête qui tourne en local sur Windows. Elle transforme les petits tracas du quotidien en crises absurdes. Cartes, alertes et rapports sont fictifs, même si la pizza est vraiment en retard.
+
 > A wildly overproduced emergency command center for ordinary problems.
 
 `CRITICAL INCIDENT: PIZZA 14 MINUTES LATE.`
